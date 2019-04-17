@@ -11,3 +11,6 @@ Here we collect our designed Storyboards. Get an idea of our App and maybe littl
 
 ## Desgined by Maxi
 ![Maxi's Storyboard](https://github.com/mobileappdevhm19/apps4students-team-3/blob/moodle_25-04-19/moodle_25-04-19/Storyboards/Image/storyboad_maxi.png)
+
+## Desgined by Giorgio
+![Giorgio's Storyboard](https://github.com/mobileappdevhm19/apps4students-team-3/blob/moodle_25-04-19/moodle_25-04-19/Storyboards/Image/storyboad_giorgio.PNG)
