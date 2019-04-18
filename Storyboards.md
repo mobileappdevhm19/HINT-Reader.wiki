@@ -3,7 +3,7 @@ Here we collect our designed Storyboards. Get an idea of our App and maybe littl
 ## Desgined by Simon
 ![Simon's Storyboard](https://github.com/mobileappdevhm19/apps4students-team-3/blob/moodle_25-04-19/moodle_25-04-19/Storyboards/Image/storyboard_simon.jpeg)
 
-## Desiged by Lisa 
+## Designed by Lisa 
 ![Lisa's Storyboard](https://github.com/mobileappdevhm19/apps4students-team-3/blob/moodle_25-04-19/moodle_25-04-19/Storyboards/Image/storyboard_lisa.PNG)
 
 ## Desgined by Sissy
