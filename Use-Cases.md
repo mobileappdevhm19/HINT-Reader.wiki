@@ -1,5 +1,3 @@
-## Our use cases:
-
 "As a linear algebra student, i need an e-book reader that displays formulas correctly, so I can learn more easily."
 
 "As a bookworm, i'd like a pleasant view on my e-book reader, so I can enjoy the book I'm reading even more. (Science context or any else)."
