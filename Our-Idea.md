@@ -11,3 +11,5 @@
 "As architecture student, my book are full of pictures, so I would like to see them next to the text that describes them or at least with very quick links from text to picture and viceversa."
 
 "As a commuter, I want to use the time to read books / documents on my mobile without zooming and / or scrolling all the time."
+
+"As a math student, I want to get to the referenced paper or book when I click on the reference in the text."
