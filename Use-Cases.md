@@ -11,3 +11,5 @@
 "As a commuter, I want to use the time to read books / documents on my mobile without zooming and / or scrolling all the time."
 
 "As a math student, I want to get to the referenced paper or book when I click on the reference in the text."
+
+"As a user of the Hint Reader, I want to get to the chapter I clicked in the contents."
