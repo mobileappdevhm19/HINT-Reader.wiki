@@ -14,4 +14,8 @@
 
 "As a user of the Hint Reader, I want to get to the chapter I clicked in the contents."
 
-"As a user of the Hint Reader, I want to get to the last viewed page when I reopen the paper / document / book"
+"As a user of the Hint Reader, I want to get to the last viewed page when I reopen the paper / document / book."
+
+"As a user of the Hint Reader, there should be something like a percentage display to get an overview of my actual reading achievement."
+
+"As a user, I want to see a list of my last opened documents."
