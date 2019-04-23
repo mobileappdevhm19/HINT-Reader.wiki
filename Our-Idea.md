@@ -1,1 +1,13 @@
-Wiki-Page for storyboards and use cases.
+## Our use cases:
+
+"As a linear algebra student, i need an e-book reader that displays formulas correctly, so I can learn more easily."
+
+"As a bookworm, i'd like a pleasant view on my e-book reader, so I can enjoy the book I'm reading even more. (Science context or any else)."
+
+"As an author of technical books, I want a clean and accurate view with formatted margins and correct formulas, so it matches the view of a written book."
+
+"With my PC I always add some note next to the text, hence I'd like to see them in a e-book reader in my smartphone when I've got some spare time."
+
+"As architecture student, my book are full of pictures, so I would like to see them next to the text that describes them or at least with very quick links from text to picture and viceversa."
+
+"As a commuter, I want to use the time to read books / documents on my mobile without zooming and / or scrolling all the time."
