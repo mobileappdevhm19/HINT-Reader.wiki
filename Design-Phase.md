@@ -12,8 +12,8 @@ _"Don't make me remember the state, let me see the state."_
 * Ability to add sticky notes to a scrollable list in the margin. Sticky notes attach to a paragraph and can have a unique colour and text label
 * Dark Mode (white-on-black) for night-time reading
 * Zooming with fingers?
-* Tapable ToC with links
-* "See fig. A" as tapable PopOver
+* Tappable ToC with links?
+* "See fig. A" as tappable PopOver?
 
 ## Bookshelf View
 * CollectionView of thumbnail images, title and other, one per document
