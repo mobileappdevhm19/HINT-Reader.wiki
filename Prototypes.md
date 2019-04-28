@@ -1,8 +1,9 @@
 # HINTreader Prototypes
 
+## Horizonal Prototype
+
 _Please ignore weird-looking rectangle artifacts, those are just bounding boxes for UI contraints and will not be displayed on-device._
 
-## Horizonal Prototype
 ![Starting screen](https://raw.githubusercontent.com/mobileappdevhm19/apps4students-team-3/feature/horizontal/XCode_Storyboards/screen_main.png)
 * Bookshelf view when opening the app
 * All Books part scrolls vertically, Most Recent scrolls horizontally
