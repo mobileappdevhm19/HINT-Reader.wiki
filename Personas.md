@@ -30,7 +30,7 @@
 * The focussed reading mode helps her concentrate on her study.
 
 
-
+<br><br><br>
 
 
 # Persona 2: Book author
