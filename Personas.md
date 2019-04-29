@@ -54,7 +54,9 @@
 * He loves plates to relax his spirit. 
 
 ## Reason for interest:
-* Ronald found the HINT-Reader at the TeX-Conference in California, where it was presented by Professor Ruckert.
-* Since the beginning Ronald uses HINT for every book he publishes and every paper he reads.
+* Ronald has never found an ebook-Reader he likes, because he really can't stand how the formulas are displayed.
+* Ronald would really like to read book digital, because he has no more space for physial books.
 
 ## Doing reseach:
+* Ronald found the HINT-Reader at the TeX-Conference in California, where it was presented by Professor Ruckert.
+* Since the beginning Ronald uses HINT for every book he publishes and every paper he reads.
