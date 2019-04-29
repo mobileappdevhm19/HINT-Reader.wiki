@@ -1,3 +1,4 @@
+![Lawinia image](https://raw.githubusercontent.com/mobileappdevhm19/apps4students-team-3/gh-pages/wiki/persona0.jpg)
 # Persona 1: Math student
 ## general information:
 ### name: Lavinia Mueller
@@ -29,9 +30,9 @@
 * Lavinia appreciates to mark the pages with colored sticky notes like infinite thumbs in a real book.
 * The focussed reading mode helps her concentrate on her study.
 
+***
 
-<br><br><br>
-
+![Ronald image](https://raw.githubusercontent.com/mobileappdevhm19/apps4students-team-3/gh-pages/wiki/persona1.jpg)
 
 # Persona 2: Book author
 ## general information:
