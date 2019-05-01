@@ -1,5 +1,17 @@
 # HINTreader Prototypes
 
+## Paper Prototype
+
+### Main View ("Bookshelf")
+![Photo of Bookshelf Paper Prototype](https://raw.githubusercontent.com/mobileappdevhm19/apps4students-team-3/gh-pages/wiki/paper_bookshelf.jpeg)
+
+
+### Reading a Document
+![Photo of Book Paper Prototype](https://raw.githubusercontent.com/mobileappdevhm19/apps4students-team-3/gh-pages/wiki/paper_book.jpeg)
+
+***
+
+
 ## Horizonal Prototype
 
 _Please ignore weird-looking rectangle artifacts, those are just bounding boxes for UI contraints and will not be displayed on-device._
