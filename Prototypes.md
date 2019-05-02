@@ -35,3 +35,13 @@ _Please ignore weird-looking rectangle artifacts, those are just bounding boxes 
 * After a second or two, the interface elements disappear to let the user focus on the text
 * Gestures to turn pages would still work in this mode
 * Tapping the screen will show the hidden controls again
+
+## Vertical Prototype
+
+![BookshelfView](https://github.com/mobileappdevhm19/apps4students-team-3/blob/gh-pages/wiki/screenshots_vertikal-prototype/bookshelfview.jpg)
+* The Start- or Mainpage of the Hintreader is a Bookshelf were you can find and open all you added books.
+* For the Prototype the View is simplified only showing one "Book"
+
+Small font-size            |  Medium font-size         |
+:-------------------------:|:-------------------------:|
+![](![Small Font Size](https://github.com/mobileappdevhm19/apps4students-team-3/blob/gh-pages/wiki/screenshots_vertikal-prototype/small-normal_p.jpg))  |  ![Large Font Size](https://github.com/mobileappdevhm19/apps4students-team-3/blob/gh-pages/wiki/screenshots_vertikal-prototype/larg-normal_p.jpg) |
