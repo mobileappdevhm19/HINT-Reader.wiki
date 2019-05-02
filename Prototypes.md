@@ -45,6 +45,19 @@ Booksheflview            |
 * For the Prototype the View is simplified only showing one "Book"
 
 
-Small font-size            |  Medium font-size         |
+Small font-size            |  Lagre font-size          |
 :-------------------------:|:-------------------------:|
 (![Small Font Size](https://github.com/mobileappdevhm19/apps4students-team-3/blob/gh-pages/wiki/screenshots_vertikal-prototype/small-normal_p.jpg))  |  ![Large Font Size](https://github.com/mobileappdevhm19/apps4students-team-3/blob/gh-pages/wiki/screenshots_vertikal-prototype/larg-normal_p.jpg) |
+* The Hintreader should have the options to change the Fontsize of the text
+* The Prototype proviedes three Fontsizes (Small, Normal, Large) which can be choosen by "a" and "A" Button in the Appbar
+
+Darkmode                 |
+:-----------------------:|
+![Darkmode](https://github.com/mobileappdevhm19/apps4students-team-3/blob/gh-pages/wiki/screenshots_vertikal-prototype/normal-dark_p.jpg)  |
+* To ensure a pleasant reading experience a darkmode is also included in the Hintreader
+
+Rotation                 |
+:-----------------------:|
+![Rotation](https://github.com/mobileappdevhm19/apps4students-team-3/blob/gh-pages/wiki/screenshots_vertikal-prototype/normal_l.jpg)  |
+* Another Feature to increase the reading experience is to be able to turn the Screen/Text
+
