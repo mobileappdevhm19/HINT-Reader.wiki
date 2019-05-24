@@ -1,0 +1,1 @@
+©2019 HINT-Reader-Team
