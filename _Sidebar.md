@@ -14,3 +14,5 @@
 ### Sprints
 
 - [[Sprint 1|First Sprint]]
+
+### [[Privacy Policy]]
