@@ -8,5 +8,5 @@
 - filling the bookshelf programmatically
 
 
-# Google Sliedes presentation:
+# Google slides presentation:
 https://docs.google.com/presentation/d/1CHPZh-70qSSiNO3n4hLMs6kgLKppI9jXwxid-2HTnLY/edit?usp=sharing
