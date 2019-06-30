@@ -15,5 +15,6 @@
 
 - [[Sprint 1|First Sprint]]
 - [[Sprint 2|Second Sprint]]
+- [[Sprint 3|Third Sprint]]
 
 ### [[Privacy Policy]]
