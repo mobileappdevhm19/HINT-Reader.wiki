@@ -1,5 +1,8 @@
 The following description is referred to the openGL branch, that hopefully will be integrated in the master.
 
+![Overall architecture](https://github.com/mobileappdevhm19/HINT-Reader/blob/gh-pages/wiki/architecture1.png)
+![](https://github.com/mobileappdevhm19/HINT-Reader/blob/gh-pages/wiki/architecture2.png)
+
 ### Database
 Currently the database that manages the BookShelfView open a json file that is stored in the assets folder and from there it reads all the stored books. The database has only one static instance so if someone update it, then it has to be update to a new version, otherwise a smartphone that already has the instance of the database won't be updated.
 
