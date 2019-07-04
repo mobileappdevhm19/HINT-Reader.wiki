@@ -18,6 +18,6 @@
 - [[Sprint 3|Third Sprint]]
 
 ### Architecture
-- [Architecture and Description of our Classes]
+- [Architecture and Description of our Classes](https://github.com/mobileappdevhm19/HINT-Reader/wiki/Architecture-and-Description-of-our-Classes)
 
 ### [[Privacy Policy]]
