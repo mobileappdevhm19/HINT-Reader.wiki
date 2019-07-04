@@ -17,4 +17,7 @@
 - [[Sprint 2|Second Sprint]]
 - [[Sprint 3|Third Sprint]]
 
+### Architecture
+- [Architecture and Description of our Classes]
+
 ### [[Privacy Policy]]
